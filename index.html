@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#090d18" />
+    <title>萤灯余烬 · 竖屏 Canvas 小游戏 Demo</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1222'/%3E%3Cpath d='M32 10C45 23 45 39 32 45C19 39 19 23 32 10Z' fill='%23fbbf24'/%3E%3Cpath d='M32 23C39 30 38 38 32 41C26 38 25 30 32 23Z' fill='%23fff7cc'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <canvas id="game" aria-label="萤灯余烬游戏画面" tabindex="0"></canvas>
+      <p class="hint">拖动 / WASD 移动 · 靠近采集 · 回到灯门撤离</p>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
